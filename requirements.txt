@@ -1,0 +1,30 @@
+# Data
+pandas>=2.0.0
+pyarrow
+google-cloud-bigquery
+db-dtypes
+yfinance
+
+# ML
+torch>=2.0.0
+transformers>=4.30.0
+scikit-learn
+scipy
+
+# API
+fastapi
+uvicorn
+
+# Dashboard
+streamlit
+plotly
+
+# Claude API
+anthropic
+
+# Database
+sqlalchemy
+
+# Utils
+python-dotenv
+tqdm
